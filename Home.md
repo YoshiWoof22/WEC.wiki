@@ -3,7 +3,8 @@
 ***
 
 # What is the WEC Wiki?
-The WECwiki Project is a hub and documentation area for all things related to the WEC (Mods, Ships, etc.).
+The WEC-Wiki-Project is an offcal documentation area for all things related to the WEC (Mods, Ships, etc.).
+My Discord Bot `WoofBot` will use this wiki as the database for the `wecwiki` command.
 
 # What is the WEC?
 The Woof Engineering Corporation (aka WEC) is a mostly-fictional corporation under which most of my creations in Minecraft, Space Engineers and other games get branded. Below you will find the official description:
