@@ -1,5 +1,5 @@
 # Welcome to the Official WEC Wiki!
-# What is the WEC?
+## What is the WEC?
 The **Woof Engineering Corporation** (colloquially known as the **WEC**) is a corporation under which I brand my Space Engineers content.
 Below is the official "in-lore" description:
 > The **Woof Engineering Corporation (WEC)** is an interstellarly-recognized engineering company, providing comprehensive solutions for space exploration, research and engineering. We are dedicated to bringing you innovative technologies, ships and vehicles designed to fulfill any Space Engineer's needs, even in the harshest environments known to humankind.
@@ -10,5 +10,5 @@ Below is the official "in-lore" description:
 > ***We are the Woof Engineering Corporation.***
 
 ***
-# What is the WEC Wiki?
+## What is the WEC Wiki?
 The **WEC-Wiki-Project** aims to be the official documentation and lore repository for the WEC and the universe around it.
