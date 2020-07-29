@@ -9,7 +9,7 @@ This however eventually resulted in an imbalance of funding, leading to certain 
 In an effort to resolve management issues and distribute the WEC's assets more efficiently, theWEC initiated a De-Merger to split into multiple "branches". These branches work independently as subsidiaries under the "WEC" banner. This resulted in a massive rework of internal communications and management, and to this day remains one of the most important decisions in the WEC.
 
 ### 1.3] Aftermath: [[The Raid of WEC Mining Base Lambda-04|Raid-of-Lambda-04]]
-With the increase of hostile incursions around Luna and the **Raid of Mining Base Lambda-04**, the WEC realized that they needed to drastically upgrade their defenses around Luna. The Board of Administrators declared a state of emergency and quadrupled the funding of the **WEC Military Command Branch** - this remains the only time since the introduction of the Branch System where an emergency funding increase was issued.
+With the increase of hostile incursions around Luna and the **Raid of Mining Base Lambda-04**, the WEC realized that they needed to drastically upgrade their defenses around Luna. The Board of Administrators declared a state of emergency and quadrupled the funding of the **WEC Security Force** - this remains the only time since the introduction of the Branch System where an emergency funding increase was issued.
 
 ***
 
