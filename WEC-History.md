@@ -13,7 +13,7 @@ Due to certain events and developments being classified, only important events a
 > * a **modular construction platform** with 4 movable arms (2 grabbers, 1 welder & 1 grinder)
 > * a **cargo container** full of *non-manufacturable* parts (compact motors, silica-glass, organic starter, etc.)
 >
-> The drilling units extracts Iron and Carbon from the rock and atmosphere of Mars, which then gets processed into basic Steel Plates and Carbon Fibers for use in manufactured. 
+> The drill/extractor units extract Iron and Carbon from the rock/atmosphere of Mars, which then get processed into basic Steel Plates and Carbon Fibers for use in on-site manufacturing. 
 > 
 > The equipment itself was launched in 2047, using 5 reusable hydrogen rockets, and was then brought to Mars using a modified lunar tugboat in 2048. After touching down on the edge of Mars' north pole, the automated equipment began constructing the habitat segments and rover bodies, which would then be assembled by the **Pioneers** upon their arrival.
 
