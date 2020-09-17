@@ -1,6 +1,6 @@
 ## History of the WEC
 This document serves to officially explain some the history behind the **Woof Engineering Corporation** in a detailed manner, whilst also touching on important events.
-Due to certain events and developments being classified, only important events and development will be mentioned. This document is subject to continuous edits and improvements, and will be updated as time goes on.
+Due to some events and developments being classified, only a select few entries will be mentioned. This document is subject to continuous edits and improvements, and will be updated as time goes on.
 ***
 ## The Mars Program - **Patience 2050**
 ### 1.1] Patience 2050 - Preparation [2046-2050]
