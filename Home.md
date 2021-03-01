@@ -1,18 +1,19 @@
 # Welcome to the Official WEC Wiki!
 ![WEC Logo](https://i.imgur.com/j7aw7Ng.png?1)
 ## What is the WEC?
-The **Woof Engineering Corporation** (or **WEC** for short) is a mostly-fictional corporation under which I brand my personal (primarily *Space Engineers*) content, such as ships/vehicles, mods and more.
-Below is the official "in-lore" description of the **WEC**, used in the *"Trinity"* lore project - a collaborative *Space Engineers* universe featuring factions & organisations made by myself (YoshiWoof22), Lunar (Lunar Kolony) and Reaver.
+The **Woof Engineering Corporation** (**WEC**) is a mostly-fictional corporation under which I brand my personal (primarily *Space Engineers*) content, such as ships/vehicles, mods and more.
+Below is the official "in-lore" description of the **WEC**, used in the *"Trinity"* collaborative lore writing project - a extensive *Space Engineers*- based universe featuring factions & events/stories made by myself (YoshiWoof22), Lunar (Lunar Kolony) and Reaver.
 
 ***
 
-> The **Woof Engineering Corporation** is widely-known throughout the Solar System for establishing a human frontier on **Mars** in [[2050|WEC-History#11-patience-2050---preparation-2046-2050]].
+The **Woof Engineering Corporation** are one of the 4 economic superpowers of the **Solar System**, and are primarily known for establishing a human colony on **Mars** with their **Aerospace Program's** [["Patience" 2050 Mission|WEC-History#11-patience-2050---preparation-2046-2050]].
+ 
+With their current headquarters on **Mars**, the **WEC** to this day remains the only interplanetary **Megacorporation** in the **Solar System**, and the only corporate entity to have complete ownership of *all* industrial & commercial sectors on a celestial body (in this case, **Mars**). The **WEC** has many [[Branches|WEC-Branch-System]] that focus on a variety of tasks such as mining, commerce & manufacturing around **Mars** and **Europa** - this allowed the **WEC** to establish a key role as one of the **Solar System's** primary suppliers of **Oxygen** and **Hydrogen**.
+
+This is the **WEC's** official description:
+> ### We continue to strive forward, providing comprehensive solutions for space exploration, research and commerce. Dedicated to precision engineering, we bring you innovative technologies & vehicles designed for civilian, commercial and industrial usage, even in the harshest environments known to humankind.
 > 
-> Founded in **2042** with headquarters in *Switzerland*, the **WEC** to this day remains a well-known leader when it comes to space engineering. With [[Branches|WEC-Branch-System]] that focus on a variety of tasks such as mining, hauling and construction around *Mars* and *Europa*, we have also established a foothold as one of the Solar System's primary hydrogen and industrial-grade ship/vehicle suppliers.
-> 
-> We continue to strive forward, providing comprehensive solutions for space exploration, research and engineering. We are dedicated to precision engineering, using it to bring you innovative technologies & vehicles designed for civilian, commercial and industrial usage, even in the harshest environments known to humankind.
->  
-> ### ***We are the Woof Engineering Corporation.***
+> ## ***We are the Woof Engineering Corporation.***
 
 ***
 
