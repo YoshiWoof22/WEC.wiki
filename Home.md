@@ -6,7 +6,7 @@ Below is the official "in-lore" description of the **WEC**, used in the *"Trinit
 
 ***
 
-The **Woof Engineering Corporation** are one of the 4 economic superpowers of the **Solar System**, and are primarily known for establishing a human colony on **Mars** with their **Aerospace Program's** [["Patience" 2050 Mission|WEC-History#11-patience-2050---preparation-2046-2050]].
+The **Woof Engineering Corporation** is one of the 4 economic superpowers of the **Solar System**, and are primarily known for establishing a human colony on **Mars** with their **Aerospace Program's** [["Patience" 2050 Mission|WEC-History#11-patience-2050---preparation-2046-2050]].
  
 With their current headquarters on **Mars**, the **WEC** to this day remains the only interplanetary **Megacorporation** in the **Solar System**, and the only corporate entity to have complete ownership of *all* industrial & commercial sectors on a celestial body (in this case, **Mars**). The **WEC** has many [[Branches|WEC-Branch-System]] that focus on a variety of tasks such as mining, commerce & manufacturing around **Mars** and **Europa** - this allowed the **WEC** to establish a key role as one of the **Solar System's** primary suppliers of **Oxygen** and **Hydrogen**.
 
