@@ -1,4 +1,4 @@
-# Welcome to the Official WEC Wiki!
+# Welcome to the Official (slightky outdated) WEC Wiki!
 ![WEC Logo](https://i.imgur.com/j7aw7Ng.png?1)
 ## What is the WEC?
 The **Woof Engineering Corporation** (**WEC**) is a mostly-fictional corporation under which I brand my personal (primarily *Space Engineers*) content, such as ships/vehicles, mods and more.
